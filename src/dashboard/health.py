@@ -89,7 +89,7 @@ def _es_hana_apagada(err_text):
 
 def _check_chatbot():
     """Verifica el endpoint /health del backend Node.js de Sapy."""
-    chat_url = os.getenv("CHATBOT_URL", "http://localhost:3000/api/chat")
+    chat_url = os.getenv("CHATBOT_URL", "http://127.0.0.1:3000/api/chat")
     health_url = (
         chat_url.rsplit("/api/chat", 1)[0] + "/health"
         if "/api/chat" in chat_url

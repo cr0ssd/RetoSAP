@@ -1,5 +1,5 @@
 ## Qué es este dashboard
-Monitorea comportamiento inusual en los registros (logs) de SAP. La actividad se divide en bloques de tiempo; un modelo de aprendizaje automático marca los bloques atípicos, estos se agrupan en eventos, cada evento relevante se clasifica en un tipo de ataque y un agente forense genera un reporte postmortem de cada uno.
+El sistema se llama Forestia (sitio: forestia.cloud). Monitorea comportamiento inusual en los registros (logs) de SAP. La actividad se divide en bloques de tiempo; un modelo de aprendizaje automático marca los bloques atípicos, estos se agrupan en eventos, cada evento relevante se clasifica en un tipo de ataque y un agente forense genera un reporte postmortem de cada uno.
 
 ## Controles de la barra lateral
 - Idioma / Language: Español o English.
