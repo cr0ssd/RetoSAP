@@ -1,0 +1,2 @@
+Datos SINTÉTICOS de demostración (octubre de 2026) generados por generar_datos_demo.py.
+No son logs reales de SAP. Las IPs pertenecen a rangos reservados para documentación (RFC 5737).
